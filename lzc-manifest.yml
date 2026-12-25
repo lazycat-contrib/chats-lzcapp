@@ -8,8 +8,8 @@ application:
       backend: http://chats:8080/
 services:
   chats:
-    # upstream: sdcb/chats:1.17.1
-    image: registry.lazycat.cloud/czyt/sdcb/chats:78540f7c26c0cab5
+    # upstream: sdcb/chats:1.17.2
+    image: registry.lazycat.cloud/czyt/sdcb/chats:44ca5f3dfbe463e8
     environment:
       - DBType=sqlite
     binds:
